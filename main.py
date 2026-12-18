@@ -91,7 +91,7 @@ def health_check():
 @app.get('/info')
 def model_info():
     return {
-        "Model Name": "SimpeGCN",
+        "Model Name": "SimpleGCN",
         "feature_dimension": 1433,
         "num_classes": 7,
         "class_mapping": CORA_CLASSES,
